@@ -3,10 +3,6 @@
 ## 5.1 Personas
 To ensure the Campus Guide meets the diverse needs of the Concordia community, the following personas have been identified to represent our primary user groups:
 
-# Personas
-
-This section defines the personas representing potential users of the Campus Guide application and describes the tasks they will perform on the system. Each persona includes considerations for accessibility to ensure the software is usable by diverse users.
-
 ## Persona 1: Alex - First-Year Student
 
 ### Profile
